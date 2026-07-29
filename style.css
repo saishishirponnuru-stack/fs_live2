@@ -1,0 +1,75 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #1a1a1a;
+  transition: background 0.6s ease;
+  color: #fff;
+}
+
+.bulb-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+#bulb {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #333;
+  box-shadow: none;
+  transition: background 0.3s linear, box-shadow 0.3s linear;
+}
+
+#bulb.fused {
+  background: #000;
+  box-shadow: inset 0 0 15px #000;
+}
+
+.bulb-base {
+  width: 40px;
+  height: 25px;
+  background: #888;
+  margin-top: -5px;
+  border-radius: 0 0 6px 6px;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 8px;
+  background: #444;
+  color: #fff;
+  transition: background 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background: #666;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#changeBtn {
+  background: #b02a2a;
+  display: none;
+}
+
+#status {
+  font-size: 14px;
+  opacity: 0.8;
+  min-height: 20px;
+}
