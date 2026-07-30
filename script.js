@@ -1,7 +1,7 @@
 // ---------- Settings ----------
 var totalLifetime = 10;     // bulb can glow for 10 seconds total
-var maxClicks = 5;          // bulb fuses after 5 button clicks
-var correctPassword = "1234"; // password to install a new bulb
+var maxClicks = 6;          // bulb fuses after 6 button clicks
+var correctPassword = "almonds"; // password to install a new bulb
 
 // ---------- Variables that track the current state ----------
 var bulbIsOn = false;
